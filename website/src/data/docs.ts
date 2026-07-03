@@ -5,6 +5,7 @@ export const DOCS = [
     { slug: "submitting", title: "Submitting" },
     { slug: "faq", title: "FAQ" },
     { slug: "event-info", title: "Event Info" },
+    { slug: "parents-guide", title: "Parents Guide" },
 ];
 
 export type DocLink = (typeof DOCS)[number];
